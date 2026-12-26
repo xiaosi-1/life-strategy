@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="docs/media/cover.png" width="100%" alt="人生战略教练 · Life Strategy — 和 AI 一起，设计人生的下一步">
+  <img src="https://cdn.jsdelivr.net/gh/xiaosi-1/life-strategy@5ab1739855d79c5b4629864e6c887687d1aebc22/docs/media/cover.png" width="100%" alt="人生战略教练 · Life Strategy — 和 AI 一起，设计人生的下一步">
 </p>
 
 <p align="center">
-  <a href="https://github.com/xiaosi-1/life-strategy/raw/refs/heads/main/downloads/life-strategy.md"><img src="docs/media/chat.svg" width="26%" alt="下载通用版"></a>&nbsp;
-  <a href="https://github.com/xiaosi-1/life-strategy/raw/refs/heads/main/downloads/life-strategy.zip"><img src="docs/media/skill.svg" width="26%" alt="下载 Codex Skill"></a>&nbsp;
-  <a href="docs/conversation.md"><img src="docs/media/story.svg" width="26%" alt="看对话示例"></a>
+  <a href="https://github.com/xiaosi-1/life-strategy/raw/refs/heads/main/downloads/life-strategy.md"><img src="https://cdn.jsdelivr.net/gh/xiaosi-1/life-strategy@5ab1739855d79c5b4629864e6c887687d1aebc22/docs/media/chat.svg" width="26%" alt="下载通用版"></a>&nbsp;
+  <a href="https://github.com/xiaosi-1/life-strategy/raw/refs/heads/main/downloads/life-strategy.zip"><img src="https://cdn.jsdelivr.net/gh/xiaosi-1/life-strategy@5ab1739855d79c5b4629864e6c887687d1aebc22/docs/media/skill.svg" width="26%" alt="下载 Codex Skill"></a>&nbsp;
+  <a href="docs/conversation.md"><img src="https://cdn.jsdelivr.net/gh/xiaosi-1/life-strategy@5ab1739855d79c5b4629864e6c887687d1aebc22/docs/media/story.svg" width="26%" alt="看对话示例"></a>
 </p>
 
 > **「把自己当战略，想清楚自己做什么事情。」**  
@@ -31,8 +31,8 @@
 
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="docs/media/questions-mobile.svg">
-    <img src="docs/media/questions.svg" width="100%" alt="企业战略对应个人三观。我是谁，究竟想要什么？企业策略对应个人路线。我该选择什么样的人生道路？企业执行对应个人行动。我的时间、金钱和精力该如何分配？">
+    <source media="(max-width: 600px)" srcset="https://cdn.jsdelivr.net/gh/xiaosi-1/life-strategy@5ab1739855d79c5b4629864e6c887687d1aebc22/docs/media/questions-mobile.svg">
+    <img src="https://cdn.jsdelivr.net/gh/xiaosi-1/life-strategy@5ab1739855d79c5b4629864e6c887687d1aebc22/docs/media/questions.svg" width="100%" alt="企业战略对应个人三观。我是谁，究竟想要什么？企业策略对应个人路线。我该选择什么样的人生道路？企业执行对应个人行动。我的时间、金钱和精力该如何分配？">
   </picture>
 </p>
 
@@ -53,7 +53,7 @@
 **他想得到更多带人成长的机会。公司希望他接下的，还有晚上出问题时兜底的责任。**
 
 <p align="center">
-  <img src="docs/media/routes.svg" width="100%" alt="两种选择变成三种。接受晋升，每月多三千，晚上要兜底。保留原岗，继续设计和排练。还有一条新路线，留在原岗试带两位同事四周。">
+  <img src="https://cdn.jsdelivr.net/gh/xiaosi-1/life-strategy@5ab1739855d79c5b4629864e6c887687d1aebc22/docs/media/routes.svg" width="100%" alt="两种选择变成三种。接受晋升，每月多三千，晚上要兜底。保留原岗，继续设计和排练。还有一条新路线，留在原岗试带两位同事四周。">
 </p>
 
 他回去多问了一句，「我能不能留在原岗，先带一次小项目？」对方同意了。试带期间不涨薪，四周后可能已经没有主管空缺。
