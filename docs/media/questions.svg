@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="272" viewBox="0 0 840 272" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" role="img" aria-label="把战略、策略、执行，换成三个能问自己的问题">
+  <rect width="840" height="272" rx="14" fill="#fbf5e9"/>
+  <g fill="#47636b" font-size="16" font-weight="600" letter-spacing="2">
+    <text x="90" y="36">企业</text><text x="257" y="36">个人</text><text x="390" y="36">问自己</text>
+  </g>
+  <path d="M34 53H806M34 122H806M34 191H806" stroke="#ded7c9"/>
+  <g transform="translate(0,88)">
+    <g transform="translate(49,0) scale(1)" stroke="#bf401d" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle r="15"/><path d="M-6 6l3-9 9-3-3 9z" fill="#cf461e"/><path d="M0-18v5M0 13v5M-18 0h5M13 0h5"/></g>
+    <g font-size="23" font-weight="650">
+      <text x="90" y="8" fill="#395760">战略</text>
+      <path d="M175 0h36m-6-6 6 6-6 6" fill="none" stroke="#ae5031" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="257" y="8" fill="#b63d1b">三观</text>
+    </g>
+    <text x="390" y="8" fill="#092735" font-size="23" font-weight="600">我是谁？我究竟想要什么？</text>
+  </g>
+  <g transform="translate(0,157)">
+    <g transform="translate(49,0) scale(1)" stroke="#bf401d" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle cx="-11" cy="10" r="3.5"/><circle cx="11" cy="-10" r="3.5"/><path d="M-7 10H7c7 0 7-10 0-10H-7c-7 0-7-10 0-10H7"/></g>
+    <g font-size="23" font-weight="650">
+      <text x="90" y="8" fill="#395760">策略</text>
+      <path d="M175 0h36m-6-6 6 6-6 6" fill="none" stroke="#ae5031" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="257" y="8" fill="#b63d1b">路线</text>
+    </g>
+    <text x="390" y="8" fill="#092735" font-size="23" font-weight="600">我该选择什么样的人生道路？</text>
+  </g>
+  <g transform="translate(0,226)">
+    <g transform="translate(49,0) scale(1)" stroke="#bf401d" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M-12 14V-14M-11-12q7-4 13-1t11 0V2Q8 5 2 2t-13 1Z"/><path d="M-16 15h9"/></g>
+    <g font-size="23" font-weight="650">
+      <text x="90" y="8" fill="#395760">执行</text>
+      <path d="M175 0h36m-6-6 6 6-6 6" fill="none" stroke="#ae5031" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="257" y="8" fill="#b63d1b">行动</text>
+    </g>
+    <text x="390" y="8" fill="#092735" font-size="23" font-weight="600">我的时间、金钱和精力该如何分配？</text>
+  </g>
+</svg>

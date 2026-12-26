@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 318" width="840" height="318" role="img" aria-labelledby="title desc">
+  <title id="title">要不要升主管？</title>
+  <desc id="desc">除了接受晋升和维持原岗，第三条路是先带两位同事试四周，再看是否适合。</desc>
+  <defs>
+    <clipPath id="edges"><rect width="840" height="318" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#edges)" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif">
+    <rect width="840" height="318" fill="#092736"/>
+    <g stroke="#27505b" stroke-width="1" fill="none" opacity=".68">
+    <path d="M875 -10c-40 56 -6 81 -32 115s-13 74 28 93 23 85 -21 126"/>
+    <path d="M869 -10c-40 56 -6 81 -32 115s-13 74 28 93 23 85 -21 126"/>
+    <path d="M863 -10c-40 56 -6 81 -32 115s-13 74 28 93 23 85 -21 126"/>
+    <path d="M857 -10c-40 56 -6 81 -32 115s-13 74 28 93 23 85 -21 126"/>
+    <path d="M851 -10c-40 56 -6 81 -32 115s-13 74 28 93 23 85 -21 126"/>
+    <path d="M845 -10c-40 56 -6 81 -32 115s-13 74 28 93 23 85 -21 126"/>
+    <path d="M839 -10c-40 56 -6 81 -32 115s-13 74 28 93 23 85 -21 126"/>
+    <path d="M833 -10c-40 56 -6 81 -32 115s-13 74 28 93 23 85 -21 126"/>
+    <path d="M827 -10c-40 56 -6 81 -32 115s-13 74 28 93 23 85 -21 126"/>
+    <path d="M821 -10c-40 56 -6 81 -32 115s-13 74 28 93 23 85 -21 126"/>
+    <path d="M815 -10c-40 56 -6 81 -32 115s-13 74 28 93 23 85 -21 126"/>
+    <path d="M809 -10c-40 56 -6 81 -32 115s-13 74 28 93 23 85 -21 126"/>
+    <path d="M803 -10c-40 56 -6 81 -32 115s-13 74 28 93 23 85 -21 126"/>
+    <path d="M797 -10c-40 56 -6 81 -32 115s-13 74 28 93 23 85 -21 126"/>
+    <path d="M791 -10c-40 56 -6 81 -32 115s-13 74 28 93 23 85 -21 126"/>
+    <path d="M785 -10c-40 56 -6 81 -32 115s-13 74 28 93 23 85 -21 126"/>
+    <path d="M-20 260 Q38 202 117 261 T282 323"/>
+    <path d="M-20 265 Q38 206 119 266 T291 328"/>
+    <path d="M-20 270 Q38 210 121 271 T300 333"/>
+    <path d="M-20 275 Q38 214 123 276 T309 338"/>
+    <path d="M-20 280 Q38 218 125 281 T318 343"/>
+    <path d="M-20 285 Q38 222 127 286 T327 348"/>
+    <path d="M-20 290 Q38 226 129 291 T336 353"/>
+    <path d="M-20 295 Q38 230 131 296 T345 358"/>
+    <path d="M-20 300 Q38 234 133 301 T354 363"/>
+    <path d="M-20 305 Q38 238 135 306 T363 368"/>
+    <path d="M-20 310 Q38 242 137 311 T372 373"/>
+    <path d="M-20 315 Q38 246 139 316 T381 378"/>
+    <path d="M-20 320 Q38 250 141 321 T390 383"/>
+    </g>
+    <path d="M52 72l4 11 15-10-11 15 10 4-13 2-5 15-4-14-15-4 15-4z" fill="#ff7041"/>
+    <circle cx="52.5" cy="90" r="3" fill="#092736"/>
+    <text x="82" y="95" font-size="14" letter-spacing="2.4" font-family="Arial,sans-serif" font-weight="700" fill="#9ec9c6">LIFE STRATEGY</text>
+    <g fill="#fff4db" font-size="40" font-weight="700">
+      <text x="39" y="155">要不要</text><text x="39" y="205">升主管？</text>
+    </g>
+    <path d="M230 155H359M254 155C298 155 270 62 327 62H359" fill="none" stroke="#659198" stroke-width="2"/>
+    <path d="M230 155H254C298 155 270 248 327 248H359" fill="none" stroke="#ff7546" stroke-width="3"/>
+    <circle r="11" cx="230" cy="155" stroke="#092736" stroke-width="5" fill="#fff2d7"/>
+    <circle r="16" cx="359" cy="248" fill="none" stroke="#ff7546" stroke-width="1.4"/>
+    <g transform="translate(359,62)">
+      <circle r="8" fill="#092736" stroke="#8bb7b9" stroke-width="3"/>
+      <text font-size="25" x="31" y="-2" font-weight="700" fill="#fff5dc">接受晋升</text>
+      <text font-size="20" x="31" y="29" fill="#bed6d6">每月多三千，晚上要兜底</text>
+    </g>
+    <g transform="translate(359,155)">
+      <circle r="8" fill="#092736" stroke="#8bb7b9" stroke-width="3"/>
+      <text font-size="25" x="31" y="-2" font-weight="700" fill="#fff5dc">留在原岗</text>
+      <text font-size="20" x="31" y="29" fill="#bed6d6">照常排练，暂时不加薪</text>
+    </g>
+    <g transform="translate(359,248)">
+      <circle r="8" fill="#ff7546" stroke="#ff7546" stroke-width="3"/>
+      <text font-size="25" x="31" y="-2" font-weight="700" fill="#ff865a">先带一个小项目</text>
+      <text font-size="20" x="31" y="29" fill="#fff6de">带两位同事试四周，再看是否适合</text>
+    </g>
+  </g>
+</svg>
