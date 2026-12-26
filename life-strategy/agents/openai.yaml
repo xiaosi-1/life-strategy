@@ -1,0 +1,4 @@
+interface:
+  display_name: "人生战略教练"
+  short_description: "从真实经历出发，边学边做人生战略，逐章形成能复盘、可续聊的个人方案"
+  default_prompt: "用 $life-strategy 陪我制定人生战略，从我当下最难的选择开始，缺什么再问，边讨论边教我自己判断。"
